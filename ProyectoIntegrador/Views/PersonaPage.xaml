@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProyectoIntegrador.Views.PersonaPage"
+             Title="Registro dePersonas">
+
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="10">
+
+            <Entry
+            Placeholder="Nombre"
+            Text="{Binding Nombre}" />
+
+            <Entry
+            Placeholder="Apellido"
+            Text="{Binding Apellido}" />
+
+            <Entry
+            Placeholder="Telefono"
+            Text="{Binding Telefono}" />
+
+            <Button
+            Text="Tomar Foto"
+            Command="{Binding TomarFotoCommand}" />
+
+            <Button
+            Text="Seleccionar Foto"
+            Command="{Binding SeleccionarFotoCommand}" />
+
+            <Image
+            HeightRequest="200"
+            WidthRequest="200"
+            Source="{Binding FotoPreview}" />
+
+            <Button
+            Text="Obtener Ubicación"
+            Command="{Binding ObtenerUbicacionCommand}" />
+
+            <Label
+            Text="{Binding Latitud}" />
+
+            <Label
+            Text="{Binding Longitud}" />
+
+            <Button
+            Text="Guardar"
+            Command="{Binding GuardarCommand}" />
+
+            <CollectionView ItemsSource="{Binding Personas}">
+
+                <CollectionView.ItemTemplate>
+
+                    <DataTemplate>
+
+                        <Frame Margin="5"
+                               BackgroundColor="Transparent">
+
+                            <VerticalStackLayout Spacing="5">
+
+                                <Image
+                                Source="{Binding FotoImagen}"
+                                HeightRequest="100"
+                                WidthRequest="100" />
+
+                                <Label Text="{Binding Nombre, StringFormat='Nombre: {0}'}" />
+                                <Label Text="{Binding Apellido, StringFormat='Apellido: {0}'}" />
+                                <Label Text="{Binding Telefono, StringFormat='Teléfono: {0}'}" />
+                                <Label Text="{Binding Latitud, StringFormat='Latitud: {0}'}" />
+                                <Label Text="{Binding Longitud, StringFormat='Longitud: {0}'}" />
+
+                            </VerticalStackLayout>
+
+                        </Frame>
+
+                    </DataTemplate>
+
+                </CollectionView.ItemTemplate>
+
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+
+</ContentPage>
