@@ -3,6 +3,7 @@ Esta aplicación fue desarrollada en .NET MAUI utilizando el patrón MVVM y SQLi
 
 
 
+
 ## Funcionalidades 🔧
 
 La aplicación permite:
