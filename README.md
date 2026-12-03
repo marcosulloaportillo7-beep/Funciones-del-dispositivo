@@ -16,3 +16,19 @@ La aplicación permite:
 - Almacenar latitud y longitud junto a cada registro.
 - Mostrar la información almacenada en un listado.
 - Abrir la ubicación registrada en el mapa del dispositivo.
+
+
+
+##Tecnologías utilizadas 🖥️
+
+- .NET MAUI
+- C#
+- SQLite
+- CommunityToolkit.MVVM
+- MediaPicker
+- Geolocation
+- Maps
+
+
+
+## Capturas de pantalla 🎞️
