@@ -19,15 +19,12 @@ La aplicación permite:
 
 
 
-##Tecnologías utilizadas 🖥️
-
+## Tecnologías utilizadas 🖥️
 - .NET MAUI
 - C#
 - SQLite
 - CommunityToolkit.MVVM
-- MediaPicker
-- Geolocation
-- Maps
+
 
 
 
